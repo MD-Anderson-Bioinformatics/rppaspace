@@ -229,7 +229,7 @@ setMethod("write.summary", signature(object="RPPASetSummary"),
 
         if (!is.null(tempLocs)) {
 			locations <- as.integer(tempLocs)
-            concs[order(locations), ]
+            concs[order(locations), , drop=FALSE]
         } else {
             concs
         }
